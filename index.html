@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEBS STORE | Premium Streetwear</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">LEBS STORE</div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#reviews-section">About us</a>
+            <div class="dropdown">
+                <a href="#category">Category▾</a>
+                <div class="dropdown-content">
+                    <a href="#t-shirts">T-Shirts</a>
+                    <a href="#pants">Pants</a>
+                    <a href="#shoes">Shoes</a>
+                </div>
+            </div>
+            <a href="#contact">Contact Us</a>
+        </nav>
+        <div class="nav-icons">
+            <a href="favorites.html" class="cart-icon-wrapper" data-tooltip="Favorites">
+                <span class="icon-btn icon-emoji">❤️</span>
+                <span id="fav-count">0</span>
+            </a>
+            <div class="cart-icon-wrapper" data-tooltip="Shopping Cart">
+                <span class="icon-btn icon-emoji">🛒</span>
+                <span id="cart-count">0</span>
+            </div>
+            <div class="icon-btn" onclick="openLoginModal()">
+                <span class="icon-emoji">👤</span>
+                <span id="login-btn-text">Login</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">New Drops Available</span>
+            <h1 class="main-title">THE STREETWEAR ERA</h1>
+            <a href="#shop" class="shop-now-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <main id="shop" class="shop-container">
+        <div class="shop-header">
+            <h2 class="section-title">Latest Arrivals</h2>
+            <span class="items-count">12 Items</span>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized Black T-Shirt" onclick="toggleFavorite('Oversized Black T-Shirt', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735859241_122180293562936348_3429489547667034039_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_NwsG-QYnHUQ7kNvwHkHSCF&_nc_oc=AdpJKBENnJ-pgSaXUOhBfCxkucTcayYJ2__tWXFX9etgzvtifOh2BBrDZsyN90Ci4Ag&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=A3Aim_lWDo8732N1dCi8pA&_nc_ss=7b2a8&oh=00_AQDkde35K74pXws8zTU1RXdgTGePDqMckY4g-AP8Mq9cJw&oe=6A4E8670" alt="Oversized Black T-Shirt">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized Black T-Shirt', 300)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized Black T-Shirt</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 300</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Oversized white T-shirt with a graphic on the back">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized white T-shirt with a graphic on the back.</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 350</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Oversized white T-shirt with a graphic on the back">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized white T-shirt with a graphic on the back.</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 350</span>
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Casual white sneakers." onclick="toggleFavorite('Casual white sneakers.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/739024957_122181008234936348_1909584433953982147_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-bICgMWzSRsQ7kNvwGuxG5_&_nc_oc=AdphDHCt3D6OEIuiDS1qDTwGUGyRIJ9Lvu_EaByM-9QFtg-SWyimFkOjNCzPjX_2uiM&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=iMPsV_b12bEFHJOBT47mvw&_nc_ss=7b2a8&oh=00_AQDk6Ig_6s5ZTB0sS_Tj7iR5pu6OBdR2cTnbk580heKXbw&oe=6A509F69" alt="Casual white sneakers">
+                    <button class="quick-add-btn" onclick="addToCart('Casual white sneakers.', 600)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Casual white sneakers.</h3>
+                        <p class="product-cat">Sneakers</p>
+                    </div>
+                    <span class="product-price">EGP 600</span>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Casual white sneakers." onclick="toggleFavorite('Casual white sneakers.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Casual white sneakers">
+                    <button class="quick-add-btn" onclick="addToCart('Casual white sneakers.', 600)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Casual white sneakers.</h3>
+                        <p class="product-cat">Sneakers</p>
+                    </div>
+                    <span class="product-price">EGP 600</span>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Oversized white T-shirt with a graphic on the back">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized white T-shirt with a graphic on the back.</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 350</span>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Oversized white T-shirt with a graphic on the back">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized white T-shirt with a graphic on the back.</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 350</span>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/735028155_122180115422936348_8070274253192153342_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XNo5gmBvCLcQ7kNvwG0lHK-&_nc_oc=Adpz1-t4R71QGXXSByyU6IT5MpRzb9H0iVx7n6Isid3P2kIY1bXcLkqorr0eeu2kfgU&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=pUbrnfkn_a0HQcnkAfxMaA&_nc_ss=7b2a8&oh=00_AQDPAxgafAFN5z78Fi5w-Jhg9THn3j9g5LJQeyCRBTSMZg&oe=6A4E89C6" alt="Oversized white T-shirt with a graphic on the back">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Oversized white T-shirt with a graphic on the back.</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 350</span>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Oversized white T-shirt with a graphic on the back." onclick="toggleFavorite('Oversized white T-shirt with a graphic on the back.', this)">🤍</button>
+                    <img src="https://scontent.fcai20-1.fna.fbcdn.net/v/t39.30808-6/741275924_122181154316936348_7980046051281146628_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x853&ctp=s1280x853&_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JipGjsv7Tc0Q7kNvwHHCbB_&_nc_oc=AdoY-EBf7x81gJDl99-aW9pianZz8MqxT1HkZMw8temgbr1KivChN42YkjvMqgWjq_k&_nc_zt=23&_nc_ht=scontent.fcai20-1.fna&_nc_gid=srqZ8SHu_Rq7oz1IPkoD2A&_nc_ss=7b2a8&oh=00_AQCmPslokLDiq6g0bneggfb64T-1Ved7evlgdpxK47Rnpg&oe=6A521869" alt="T-Shirt Mockup">
+                    <button class="quick-add-btn" onclick="addToCart('Oversized white T-shirt with a graphic on the back.', 350)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">T-Shirt Mockup</h3>
+                        <p class="product-cat">T-Shirts</p>
+                    </div>
+                    <span class="product-price">EGP 250</span>
+                </div>
+            </div>
+        
+
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Jeans" onclick="toggleFavorite('Jeans', this)">🤍</button>
+                    <img src="https://scontent.fcai20-3.fna.fbcdn.net/v/t39.30808-6/737297571_122180812898936348_6513635431542596580_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1536&ctp=s1024x1536&_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vw96qBTVQzEQ7kNvwFPsU0t&_nc_oc=Adpf19qcLNdYmULk2p1i2rAP8dg4FC5wQP7OarXxBzg3cUj6K47X1787z0Y70wRSPkM&_nc_zt=23&_nc_ht=scontent.fcai20-3.fna&_nc_gid=FeA7-zGpDiJj0wKEthzuUg&_nc_ss=7b2a8&oh=00_AQC2FgbAwggCICwlvoqb6crwXzxPfnPhGeo9cnnh1idRUA&oe=6A4EDC38" alt="Jeans">
+                    <button class="quick-add-btn" onclick="addToCart('Jeans', 400)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Jeans</h3>
+                        <p class="product-cat">Pants</p>
+                    </div>
+                    <span class="product-price">EGP 400</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <button class="fav-btn" data-product="Nike Shox TL" onclick="toggleFavorite('Nike Shox TL', this)">🤍</button>
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/740563043_122180840702936348_7325076755608390120_n.jpg?stp=dst-jpg_tt6&cstp=mx1122x1402&ctp=s1122x1402&_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QuEgVSwDTe0Q7kNvwGBfi4I&_nc_oc=AdoBf4bYTMWvH5ADHoY97s9LkCTx-LL9Zxh0TT-SzBQj6GVh2xu1zU0Ro3hi5SCr7Fw&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=xeY4s53tHh80errIz3GbWg&_nc_ss=7b2a8&oh=00_AQCnmcCi4VXjI9M7ZUjLgElV-kU7C4-w18KaMP14buajtg&oe=6A4EFA0B" alt="Nike Shox TL">
+                    <button class="quick-add-btn" onclick="addToCart('Nike Shox TL', 600)">+ Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Nike Shox TL</h3>
+                        <p class="product-cat">Shoes</p>
+                    </div>
+                    <span class="product-price">EGP 600</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="login-modal" class="modal-overlay">
+        <div class="modal-box">
+            <span class="modal-close" onclick="closeLoginModal()">×</span>
+            <h2>Login</h2>
+            <input type="text" id="login-name" placeholder="Your Name">
+            <input type="email" id="login-email" placeholder="Your Email">
+            <button onclick="submitLogin()">Continue</button>
+        </div>
+    </div>
+
+    <!-- Reviews Section -->
+   <section id="reviews-section">
+    <div style="text-align: center; margin-bottom: 40px;">
+        <h2>What Customers Say</h2>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-1.fna.fbcdn.net/v/t39.30808-6/739214580_1351234083820836_2632321768523309841_n.jpg?stp=dst-jpg_tt6&cstp=mx2043x2048&ctp=s2043x2048&_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFe8F8Xtov_6OFpTRrReKqPvDNuKvZ7n2i8M24q9nufaIEX8kpMid_qy8AENe8NGDCx6wUolQl8xzQj9eUZ2XwM&_nc_ohc=xaJYyo0zP8EQ7kNvwGuRAzc&_nc_oc=Adpgd7E2WTjmxRI4rfd_Oamu6VWBqRII3JsYnIdFwz9Y8NAca4QDSFzf5tV11T9xIYM&_nc_zt=23&_nc_ht=scontent.fcai20-1.fna&_nc_gid=RVXndH0DcGbDl2W350Q4Dg&_nc_ss=7b2a8&oh=00_AQD5bo7QccIx-rvpsrnZ5duSpCMDOIPFm4zA2r6Tnk17mw&oe=6A516D64" alt="Yasein Ahmed">
+                    <div>
+                        <h4>Yasein Ahmed <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Oct 12, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text">Great quality and fast delivery! Highly recommended. The customer service was also very helpful.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="47">47</span>
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-6.fna.fbcdn.net/v/t39.30808-6/727884515_990259050549745_8906207977829392241_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEuWAX-bnS2hmrtKP0LDwqf7g4UJZT7lgDuDhQllPuWAEIRti_OUmRW_qyaeVKWfI9tFeJvGkgTxdWcK5uyS55l&_nc_ohc=puQmQlJEcjoQ7kNvwHzEi41&_nc_oc=AdroI4K2Reu7Psd4lc_ZpKNqKqTU8WQWEe37PSZz5B0W038yQyQITLMdXcx5mUyz3s0&_nc_zt=23&_nc_ht=scontent.fcai20-6.fna&_nc_gid=NfNQdFTDHGb889p2wyh9cg&_nc_ss=7b2a8&oh=00_AQDIzH2v1orzb8tAfQ8FcrFdKZYaPNLvugCgoVh2bKZgyg&oe=6A518C8C" alt="Adam Elhalawany">
+                    <div>
+                        <h4>Adam Elhalawany <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Nov 04, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text">Love the new collection. Amazing experience! Will definitely buy again from Lebs store.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="62">62</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-5.fna.fbcdn.net/v/t39.30808-6/688961259_1620676162523811_1672648262427688223_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s1200x1200&_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGQQ9UDy2Te9St6f6IQS6bMbXS6cul2MB1tdLpy6XYwHZdiBWssfN-HcK72sHiNNoYW6UzqqKRA_m7LgmlSI7Vq&_nc_ohc=fc8dhzIJnZEQ7kNvwFp-bjY&_nc_oc=AdoNfyOAVO_FGqjZ1BglSyt3in6gNanz-q-VMRqn_FFVsUt9jasRISOQeC9YVucWz0A&_nc_zt=23&_nc_ht=scontent.fcai20-5.fna&_nc_gid=qz7qi3vGrCiFADr9mR1sPw&_nc_ss=7b2a8&oh=00_AQA-CHdwlJSgptT-_M5R-x8mkBLFD19H9IABVJ0oPKakmg&oe=6A517921" alt="Mohamed Tamer">
+                    <div>
+                        <h4>Mohamed Tamer <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐☆ <span class="review-date">April 17, 2026</span></p>
+                    </div>
+                </div>
+                <p class="review-text">Good prices and excellent products. The delivery took one extra day, but totally worth it.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="18">18</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-2.fna.fbcdn.net/v/t39.30808-6/604857623_869064425871207_123348337650757928_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1091&ctp=s1080x1091&_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEEGINX0KRPGU0blL1U7TrguIwAbnooNBi4jABueig0GKyavBfzLfgdQEetWC8jkqcrjBR9y00tFPwB1x4NvhJc&_nc_ohc=lP1kQsQoF5UQ7kNvwG0TyZj&_nc_oc=Adq3C_KZkIafMvov5decWHBXiFnTMavIx8J3Ic9FIHQG-Dizz7pk-RBFzLVfRjoSRO0&_nc_zt=23&_nc_ht=scontent.fcai20-2.fna&_nc_gid=iHJf6a1_Bzv5RXQqcswdZg&_nc_ss=7b2a8&oh=00_AQDEvdkqVR5uhkIh6PB9SYfBwQ_Lu8Dh28QyDpGQ-2nAmA&oe=6A516AC0" alt="Mohamed Mahmoud">
+                    <div>
+                        <h4>Mohamed Mahmoud <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Jan 22, 2026</span></p>
+                    </div>
+                </div>
+                <p class="review-text">The shoes fit perfectly. Very happy with my purchase! Beautiful packaging as well.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="91">91</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-3.fna.fbcdn.net/v/t39.30808-6/571138093_3854456414854464_460985079419845368_n.jpg?stp=dst-jpg_tt6&cstp=mx1010x1012&ctp=s1010x1012&_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFBlZEA4P4tDFap6dfPsnwBZ_5Re9Jecshn_lF70l5yyHkCg2-0dn2Eeom9OU7AOd_pssPnhyQ8hlrWpPkKvCJW&_nc_ohc=3L3ZXxy_FqQQ7kNvwFqFWyZ&_nc_oc=Adprek5RSYOx9raME9-IIbxKtdztCIoBH94y4tnNAeT-BTza4B5ddu-GNDF-hMDv68E&_nc_zt=23&_nc_ht=scontent.fcai20-3.fna&_nc_gid=BOFbaKd23_6lgpVVtgRMUA&_nc_ss=7b2a8&oh=00_AQC4_7_acqehgiZJ2-L0FtXWeJE-kMkYZpFHD3yR0haPoQ&oe=6A518D10" alt="Mohab Hassan">
+                    <div>
+                        <h4>Mohab Hassan <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Oct 12, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text"> Amazing quality! The fabric feels great, and the size fits perfectly. I'll definitely order again.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="34">34</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-5.fna.fbcdn.net/v/t39.30808-6/561626112_122245643426249422_9057137435364709358_n.jpg?stp=dst-jpg_tt6&cstp=mx864x858&ctp=s864x858&_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFR2pKvyD6lBvO0GtqlNRO3fV76SEkiVx99XvpISSJXH9_xiWHk1U4i9DNnHfjXSBz9ffJdxRE4vtnODDAMjchd&_nc_ohc=cJz7L25sjskQ7kNvwEXm8sN&_nc_oc=Adp7j2UVGDHZdDymgczdcIOF-b6oezLUnFUzohWlalT4vUpuMzHESkSnYHir3Fn41xM&_nc_zt=23&_nc_ht=scontent.fcai20-5.fna&_nc_gid=zdXNtwOAz1kb9M6yFdajiw&_nc_ss=7b2a8&oh=00_AQAIA11if2PDNJZKM5--YXQNOsQMwb6O8QJx6dSlFQkO9A&oe=6A51769B" alt="Adham Fouad">
+                    <div>
+                        <h4>Adham Fouad <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Oct 12, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text">Fast delivery and excellent service. The clothes look exactly like the pictures. Highly recommended!.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="25">25</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-5.fna.fbcdn.net/v/t39.30808-6/730414239_1539620804227287_3860783762121202220_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEu8pUV-oj5rnU3N1gfreeK6hYZTf9XKKDqFhlN_1cooPTZ9AJn3yPsyWchc_fj4FuiJiueKt0sRerVTWbl9Tw5&_nc_ohc=G0s_io6CHUsQ7kNvwFr0si8&_nc_oc=AdrJkA_EyXylTc7_vvL5tRJS8gZDwIP5g_UeAbgJUkSr_ZgJIm4-05G_xf7SyzVRllA&_nc_zt=23&_nc_ht=scontent.fcai20-5.fna&_nc_gid=LcO6Hg9M3Q_nQcvDfXfw7g&_nc_ss=7b2a8&oh=00_AQBiokzkxrr7Ujq_x9M65BTfxNZTM6q5QS_4zZYJMP4uSw&oe=6A516E43" alt="Ahmed Osama">
+                    <div>
+                        <h4>Ahmed Osama <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Oct 12, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text">I'm very happy with my purchase. The material is soft, comfortable, and worth every penny.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="58">58</span>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="https://scontent.fcai20-4.fna.fbcdn.net/v/t39.30808-6/678216624_122133997353126083_2441794694069734151_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=s1200x1600&_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFgYVEmcZTd1Pd3Ms1KCCQWp0NY5tt0tO6nQ1jm23S07hxnGhF-ullSuyMxJPLe_lYLhb5wfflBwjPtXI-lRSoz&_nc_ohc=WmEeF1MBvjQQ7kNvwGU2UjG&_nc_oc=AdrOIY_9_P5sZ0NnTDWVwKD01RgR9Z3XFK5oDmIGVKuueQeVPE82UmEvIxL6dViAWPk&_nc_zt=23&_nc_ht=scontent.fcai20-4.fna&_nc_gid=2uOFoLHRUigQZMmJ-r84Rg&_nc_ss=7b2a8&oh=00_AQC0c27uyVqltyGL5rwIyV9HLBBxL-U-rjmOC3Uqd-dVcg&oe=6A51886A" alt="Youssef Ahmed">
+                    <div>
+                        <h4>Youssef Ahmed <span class="verified-badge">✔ Verified Buyer</span></h4>
+                        <p class="stars">⭐⭐⭐⭐⭐ <span class="review-date">Oct 12, 2025</span></p>
+                    </div>
+                </div>
+                <p class="review-text">Great experience! Stylish design, perfect fit, and the quality exceeded my expectations.</p>
+                <div class="review-footer">
+                    <button class="like-btn" onclick="likeReview(this)">❤️ Like</button>
+                    <span class="like-count" data-base="40">40</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-sub">Have a question? Reach out to us anytime.</p>
+
+        <div class="contact-links">
+            <div class="contact-item phone-item">
+                <span class="contact-icon">📞</span>
+                <span>010 3682 7193</span>
+                <a href="https://wa.me/201036827193" target="_blank" class="inline-wa-link">Chat on WhatsApp</a>
+            </div>
+
+            <a href="https://whatsapp.com/channel/0029Vb7gSOhL7UVN5t27sc1w" target="_blank" class="contact-item">
+                <span class="contact-icon">📢</span>
+                <span>WhatsApp Channel</span>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61578090445777" target="_blank" class="contact-item">
+                <span class="contact-icon">📘</span>
+                <span>Facebook Page</span>
+            </a>
+        </div>
+
+        <p class="footer-note">© 2026 LEBS STORE. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
